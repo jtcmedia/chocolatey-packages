@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsPath  = Split-Path $MyInvocation.MyCommand.Definition
-$url64 = 'https://storage.tdarr.io/versions/3.10.00/win32_x64/Tdarr_Node.zip'
-$checksum64 = 'e12710aa3bb0e45f1e81ecc9cf9101fb71a07fb538d3a3dea3b32ed50fe106b7'
+$url64 = 'https://storage.tdarr.io/versions/3.11.00/win32_x64/Tdarr_Node.zip'
+$checksum64 = '0da35c3ee98a50c7f14a91de29310230b6d1a3be64454a74d38b9d0de6437140'
 
 
 $packageArgs = @{

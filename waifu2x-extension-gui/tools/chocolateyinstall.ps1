@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsPath  = Split-Path $MyInvocation.MyCommand.Definition
-$url64 = 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/download/v3.143.01/Waifu2x-Extension-GUI-v3.143.01-Win64.7z'
-$checksum64 = 'f9fa9da70841bd207f3a9ac1c001d0135095b99bda4a8dec761b587ab93cfd46'
+$url64 = 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/download/v3.144.01/Waifu2x-Extension-GUI-v3.144.01-Win64.7z'
+$checksum64 = 'c4f4d2fd0a6db93184f6d6a34d6731ec5d0c570e11c6876758b8aba07087ff16'
 
 
 $packageArgs = @{
