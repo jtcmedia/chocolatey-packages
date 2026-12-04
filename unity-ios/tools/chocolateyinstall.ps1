@@ -2,8 +2,8 @@
 
 $packageName    = 'unity-ios'
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64          = 'https://download.unity3d.com/download_unity/34837772f4f8/TargetSupportInstaller/UnitySetup-iOS-Support-for-Editor-6000.6.11f1.exe'
-$checksum64     = '65fb5dc180fda5caddb74b33950ca43312ad253a1ad776f32c2ef0210fb62435'
+$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-iOS-Support-for-Editor-6000.6.12f1.exe'
+$checksum64     = '2cb987a3645ae02b29cc83ebd27866329831096affad726b5e9d4400d6a63f95'
 
 $packageArgs = @{
   packageName    = $packageName
