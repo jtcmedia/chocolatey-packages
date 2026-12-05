@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64          = 'https://download.unity3d.com/download_unity/34837772f4f8/TargetSupportInstaller/UnitySetup-Mac-Mono-Support-for-Editor-6000.6.11f1.exe'
-$checksum64     = 'ae2d4147e16c3c5451f0245c9f07a34a00bab709f977d809f4a4acc07e527e0e'
+$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-Mac-Mono-Support-for-Editor-6000.6.12f1.exe'
+$checksum64     = '85ecdcf0daecba28e9c816f2f376b110744a4eed11aaa8afaf99b37cb0dcf546'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
