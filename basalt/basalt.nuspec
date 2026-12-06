@@ -6,7 +6,7 @@
     <version>0.7.0</version>
     <packageSourceUrl>https://github.com/jtcmedia/chocolatey-packages/tree/master/basalt</packageSourceUrl>
     <owners>jtcmedia</owners>
-    <title>basalt</title>
+    <title>Basalt</title>
     <authors>Jesús Gulfo</authors>
     <projectUrl>https://basalt.jgulfo.com/</projectUrl>
     <iconUrl>https://rawcdn.githack.com/jtcmedia/chocolatey-packages/9e3c1327036326940d4048d0d8beea61dad4c05d/icons/basalt.png</iconUrl>
