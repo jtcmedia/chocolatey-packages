@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>basalt</id>
+    <version>0.7.0</version>
+    <packageSourceUrl>https://github.com/jtcmedia/chocolatey-packages/tree/master/basalt</packageSourceUrl>
+    <owners>jtcmedia</owners>
+    <title>basalt</title>
+    <authors>Jesús Gulfo</authors>
+    <projectUrl>https://basalt.jgulfo.com/</projectUrl>
+    <iconUrl>https://rawcdn.githack.com/jtcmedia/chocolatey-packages/9e3c1327036326940d4048d0d8beea61dad4c05d/icons/basalt.png</iconUrl>
+    <copyright>Copyright (c) 2026 Jesús Gulfo</copyright>
+    <licenseUrl>https://github.com/jesdga95/basalt/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/jesdga95/basalt</projectSourceUrl>
+    <docsUrl>https://github.com/jesdga95/basalt</docsUrl>
+    <bugTrackerUrl>https://github.com/jesdga95/basalt/issues</bugTrackerUrl>
+    <tags>basalt llm nvidia blackwell qwen3.8 qwen4 inkling gemma glm hy4 local inference engine cuda</tags>
+    <summary>Local inference engine optimized for NVIDIA Blackwell</summary>
+    <description><![CDATA[# basalt
+
+Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: [basalt.jgulfo.com](https://basalt.jgulfo.com/).
+
+## Maintainer's Note
+
+I produce and maintain Chocolatey packages in my spare time, for free. If you use my packages, and appreciate the time and effort I put into making and maintaining them, please consider [making a small donation](https://www.buymeacoffee.com/jtcmedia). Thank-you!
+]]></description>
+    <releaseNotes>https://github.com/jesdga95/basalt/releases/tag/v0.7.0</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
