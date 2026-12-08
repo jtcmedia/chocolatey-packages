@@ -13,7 +13,7 @@ $packageArgs = @{
 
 Get-ChocolateyUnzip @packageArgs
 
-$files = Get-ChildItem $packageArgs.UnzipLocation -Include *.exe -Recurse
+$files = Get-ChildItem $packageArgs.Destination -Include *.exe -Recurse
 foreach ($file in $files) {
     New-Item "$file.ignore" -type file -Force | Out-Null
 }
