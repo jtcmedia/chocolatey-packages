@@ -4,14 +4,14 @@ in verifying that this package's contents are trustworthy.
 
 1.  Download the installer:
 
-    x64: https://github.com/jesdga95/basalt/releases/download/v0.7.0/basalt-v0.7.0-windows-x64.zip
+    x64: https://github.com/jesdga95/basalt/releases/download/v0.7.1/basalt-v0.7.1-windows-x64.zip
 
 2.  You can use one of the following methods to obtain the checksum: 
     - Use powershell function 'Get-FileHash'
     - Use Chocolatey utility 'checksum.exe'
     - Using AU:
-        Get-RemoteChecksum https://github.com/jesdga95/basalt/releases/download/v0.7.0/basalt-v0.7.0-windows-x64.zip
+        Get-RemoteChecksum https://github.com/jesdga95/basalt/releases/download/v0.7.1/basalt-v0.7.1-windows-x64.zip
 
 3.  Compare to Checksum:
 
-    checksum64: B4DF2485BDCCB6A2C565D3B26E8A21A1F8F4EA3056ED4ACD764A41FA07DEB8B2
+    checksum64: BC39B60E2929CA274F693B7C7A76E988698A052A37C36F90765D9BAC1AEBE65C

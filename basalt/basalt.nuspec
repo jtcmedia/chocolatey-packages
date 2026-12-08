@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>basalt</id>
-    <version>0.7.0</version>
+    <version>0.7.1</version>
     <packageSourceUrl>https://github.com/jtcmedia/chocolatey-packages/tree/master/basalt</packageSourceUrl>
     <owners>jtcmedia</owners>
     <title>Basalt</title>
@@ -26,7 +26,7 @@ Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next
 
 I produce and maintain Chocolatey packages in my spare time, for free. If you use my packages, and appreciate the time and effort I put into making and maintaining them, please consider [making a small donation](https://www.buymeacoffee.com/jtcmedia). Thank-you!
 ]]></description>
-    <releaseNotes>https://github.com/jesdga95/basalt/releases/tag/v0.7.0</releaseNotes>
+    <releaseNotes>https://github.com/jesdga95/basalt/releases/tag/v0.7.1</releaseNotes>
     <dependencies>
       <dependency id="cuda" version="13" />
       <dependency id="python" version="3.12" />
