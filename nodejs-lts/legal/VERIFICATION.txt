@@ -4,7 +4,7 @@ in verifying that this package's contents are trustworthy.
 
 1.  Download the installer:
 
-    x64: https://nodejs.org/download/release/latest-v26.x/node-v26.14.0-x64.msi
+    x64: https://nodejs.org/download/release/latest-v26.x/node-v26.15.0-x64.msi
 
 2.  Download Checksums:
     
@@ -16,6 +16,6 @@ in verifying that this package's contents are trustworthy.
     - Use powershell function 'Get-FileHash'
     - Use Chocolatey utility 'checksum.exe'
     - Using AU:
-        Get-RemoteChecksum https://nodejs.org/download/release/latest-v26.x/node-v26.14.0-x64.msi
+        Get-RemoteChecksum https://nodejs.org/download/release/latest-v26.x/node-v26.15.0-x64.msi
     
-    checksum64: 15733229F9D24A1F152926EC7FE0ECDE91060DF53F260EEF24DDCB24767237C5
+    checksum64: 602CBDABC96EEE5791CE5240C335D93932787CE746D35A48016AC16DDD734CA4
