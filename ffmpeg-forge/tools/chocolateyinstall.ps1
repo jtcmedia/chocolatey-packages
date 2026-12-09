@@ -4,16 +4,10 @@ $toolsPath = Split-Path $MyInvocation.MyCommand.Definition
 $packageArgs = @{
   PackageName     = $env:ChocolateyPackageName
   FileFullPath64  = gi $toolsPath\*.rar
-  Destination     = $toolsPath
+  Destination     = $(Get-ToolsLocation)
 }
 
 Get-ChocolateyUnzip @packageArgs
-
-$files = Get-ChildItem $packageArgs.Destination -Include *.exe -Recurse
-foreach ($file in $files) {
-  #generate an ignore file
-  New-Item "$file.ignore" -type file -Force | Out-Null
-}
 
 $pp = Get-PackageParameters
 if (-Not $pp.NoDesktopIcon) {
@@ -23,4 +17,4 @@ if (-Not $pp.NoDesktopIcon) {
     -TargetPath "$($packageArgs.Destination)\FFmpeg\FFmpegForge.exe"
 }
 
-rm $toolsPath\*.rar -ea 0
+rm $toolsPath\*.zip -ea 0
