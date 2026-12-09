@@ -17,4 +17,4 @@ if (-Not $pp.NoDesktopIcon) {
     -TargetPath "$($packageArgs.Destination)\FFmpeg\FFmpegForge.exe"
 }
 
-rm $toolsPath\*.zip -ea 0
+rm $toolsPath\*.rar -ea 0 # delete installer rar
