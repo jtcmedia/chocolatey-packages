@@ -9,7 +9,7 @@ $packageArgs = @{
 
 Get-ChocolateyUnzip @packageArgs
 
-Rename-Item -Path "$($Get-ToolsLocation)\FFmpeg" -NewName "FFmpegForge"
+Rename-Item -Path "$(Get-ToolsLocation)\FFmpeg" -NewName "FFmpegForge"
 
 $pp = Get-PackageParameters
 if (-Not $pp.NoDesktopIcon) {
