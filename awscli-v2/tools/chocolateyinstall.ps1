@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop';
 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64      = 'https://awscli.amazonaws.com/AWSCLIV2-2.43.7.msi'
-$checksum64 = '09c98923814c2a00c7df4cc50642ad8e8c4f0a630fc21353e25d521f44ffd80f'
+$url64      = 'https://awscli.amazonaws.com/AWSCLIV2-2.44.1.msi'
+$checksum64 = '3bd5676cb9c506c895c8b6f64de3d29dae792af17927aff0bedfb2cdc9cf5875'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
