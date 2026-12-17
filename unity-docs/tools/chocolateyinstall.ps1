@@ -2,8 +2,8 @@
 
 $packageName    = 'unity-docs'
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64          = 'https://cloudmedia-docs.unity3d.com/docscloudstorage/6000.6/UnityDocumentation.zip'
-$checksum64     = '185d21b0d13d36f900413d6d8a554af71c8b09b3e16e3bd48900a84058951d65'
+$url64          = 'https://cloudmedia-docs.unity3d.com/docscloudstorage/6000.7/UnityDocumentation.zip'
+$checksum64     = 'f13f4e2faf829dddc670cd9beb1b7034146d29a18740ac0a337d923a98f70482'
 
 $packageArgs = @{
   packageName    = $packageName

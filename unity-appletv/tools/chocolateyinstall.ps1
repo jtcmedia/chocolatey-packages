@@ -2,8 +2,8 @@
 
 $packageName    = 'unity-appletv'
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-AppleTV-Support-for-Editor-6000.6.12f1.exe'
-$checksum64     = '77331831b096488a48d0eeda613277ddb3f8499559604fa42ef8660f5e030386'
+$url64          = 'https://download.unity3d.com/download_unity/d6f3d73be958/TargetSupportInstaller/UnitySetup-AppleTV-Support-for-Editor-6000.7.1f1.exe'
+$checksum64     = '0f8afd928141fae5ea05b7235675cb86f4b160d78a173221469494f8a74b0253'
 
 $packageArgs = @{
   packageName    = $packageName

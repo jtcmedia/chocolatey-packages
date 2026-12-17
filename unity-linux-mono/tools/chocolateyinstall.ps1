@@ -2,8 +2,8 @@
 
 $packageName    = $env:ChocolateyPackageName
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-Linux-Mono-Support-for-Editor-6000.6.12f1.exe'
-$checksum64     = '5f9281848bbe73769e42ec0a8819bf67d59871830a659b2234fc9371328e2eaf'
+$url64          = 'https://download.unity3d.com/download_unity/d6f3d73be958/TargetSupportInstaller/UnitySetup-Linux-Mono-Support-for-Editor-6000.7.1f1.exe'
+$checksum64     = 'cb82e216257e5ff06fb31e4d4ef2faaab644855447c51549d6b67b5be0275f63'
 
 $packageArgs = @{
   packageName    = $packageName

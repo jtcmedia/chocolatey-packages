@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-Windows-IL2CPP-Support-for-Editor-6000.6.12f1.exe'
-$checksum64     = 'ce75914e3ea44baf449ca076d41714a1e9964c30619752d7f8582b3b589fe4b1'
+$url64          = 'https://download.unity3d.com/download_unity/d6f3d73be958/TargetSupportInstaller/UnitySetup-Windows-IL2CPP-Support-for-Editor-6000.7.1f1.exe'
+$checksum64     = '85fe439ec0e7421efefc1b7502f937707143873ca8fea66265065ae1a92599a8'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

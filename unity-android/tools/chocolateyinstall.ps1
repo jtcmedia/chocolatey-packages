@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-6000.6.12f1.exe'
-$checksum64     = 'a01e8f341a5e520c41ac026ae3e803864780b0a4b3127fb12968f5b549a0ca2a'
+$url64          = 'https://download.unity3d.com/download_unity/d6f3d73be958/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-6000.7.1f1.exe'
+$checksum64     = '1606e229b927bce52702d6e26747f773f3dcefd6970cc6c9ca17d5c27cd7b685'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

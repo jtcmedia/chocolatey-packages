@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64          = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/TargetSupportInstaller/UnitySetup-WebGL-Support-for-Editor-6000.6.12f1.exe'
-$checksum64     = 'c315b460c0e4ade686e7a7329b3e228671cb1bc259d027ee0509700678f6ba2c'
+$url64          = 'https://download.unity3d.com/download_unity/d6f3d73be958/TargetSupportInstaller/UnitySetup-WebGL-Support-for-Editor-6000.7.1f1.exe'
+$checksum64     = '7b9ebb6da5278091cabcd8c84ef16bf15e558e3ae6c17d01a6670f9ff2a3e149'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

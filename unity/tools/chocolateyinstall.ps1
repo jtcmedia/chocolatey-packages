@@ -2,8 +2,8 @@
 
 $packageName        = 'unity'
 $toolsDir           = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64              = 'https://download.unity3d.com/download_unity/ab2f669eaf9f/Windows64EditorInstaller/UnitySetup64-6000.6.12f1.exe'
-$checksum64         = '1600cf61ea1c5b5eb46a840fd093051176e5b285d3e3901513ac8a186b7b8e09'
+$url64              = 'https://download.unity3d.com/download_unity/d6f3d73be958/Windows64EditorInstaller/UnitySetup64-6000.7.1f1.exe'
+$checksum64         = '8af339d3bf5be4354558bd39de26e108ae799eab71e10e0edc4d92be0f28ad24'
 
 $args = '/S'
 
