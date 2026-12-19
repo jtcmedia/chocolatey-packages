@@ -4,14 +4,14 @@ in verifying that this package's contents are trustworthy.
 
 1.  Download the installer:
 
-    x64: https://github.com/Gaurox/FrameShift/releases/download/v1.24.0/FrameShift_1.24.0_Setup.exe
+    x64: https://github.com/Gaurox/FrameShift/releases/download/v1.25.1/FrameShift_1.25.1_Setup.exe
 
 2.  You can use one of the following methods to obtain the checksum: 
     - Use powershell function 'Get-FileHash'
     - Use Chocolatey utility 'checksum.exe'
     - Using AU:
-        Get-RemoteChecksum https://github.com/Gaurox/FrameShift/releases/download/v1.24.0/FrameShift_1.24.0_Setup.exe
+        Get-RemoteChecksum https://github.com/Gaurox/FrameShift/releases/download/v1.25.1/FrameShift_1.25.1_Setup.exe
 
 3.  Compare to Checksum:
 
-    checksum64: 731AF09C5964317F37E71F2F73C4A17BADE20751C63D9DF7BCFFA629E545E04A
+    checksum64: BC1EDE3CF9382B6DE36A9AF6917C7DA41B990496C851FBC1821366CD6A0C52F2
