@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://www.selur.de/files/hybrid_downloads/Hybrid_2026.12.02.1_SETUP.exe'
-$checksum64 = 'afb18e418bff0c87d1a923fed60b9ca172fded7e8ba69a4edccaf9bf4971ad8a'
+$url64      = 'https://www.selur.de/files/hybrid_downloads/Hybrid_2026.12.21.1_SETUP.exe'
+$checksum64 = 'd48f835eed8966e5475701702105f8bb318cdfb6b4307f59a70f4d53e059ede2'
 
 $packageArgs = @{
   PackageName            = $env:ChocolateyPackageName
