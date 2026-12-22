@@ -4,14 +4,14 @@ in verifying that this package's contents are trustworthy.
 
 1.  Download the installer:
 
-    x64: https://github.com/balena-io/balena-cli/releases/download/v26.3.4/balena-cli-v26.3.4-windows-x64-installer.exe
+    x64: https://github.com/balena-io/balena-cli/releases/download/v26.3.5/balena-cli-v26.3.5-windows-x64-installer.exe
 
 2.  You can use one of the following methods to obtain the checksum: 
     - Use powershell function 'Get-FileHash'
     - Use Chocolatey utility 'checksum.exe'
     - Using AU:
-        Get-RemoteChecksum https://github.com/balena-io/balena-cli/releases/download/v26.3.4/balena-cli-v26.3.4-windows-x64-installer.exe
+        Get-RemoteChecksum https://github.com/balena-io/balena-cli/releases/download/v26.3.5/balena-cli-v26.3.5-windows-x64-installer.exe
 
 3.  Compare to Checksum:
 
-    checksum64: 7B21CE9CAF030E3F6ABAEBF98B35D280550296A574594B18B064F624B5304359
+    checksum64: 3C7D6F95BF6077CA11F15EA846B0EC3C418AEC7396FD06CEAC7EDD8B7D7B06BA
