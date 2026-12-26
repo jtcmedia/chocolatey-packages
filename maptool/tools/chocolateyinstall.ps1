@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsPath  = Split-Path $MyInvocation.MyCommand.Definition
-$url32      = 'https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9.msi'
-$checksum32 = '6f56346afd993eee3211c90581782d594fa8b009957cb2d0e0a483b5eb771b8e'
+$url32      = 'https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10.msi'
+$checksum32 = 'dcbcb7215c67cff71e25a3a2e20f78e6549369496f27fbba2c41f4d03f859e8c'
 
 $packageArgs = @{
   PackageName     = $env:ChocolateyPackageName
